@@ -12,7 +12,7 @@ htmlcov/
 # Jupyter Notebooks
 .ipynb_checkpoints/
 
-# Credenciais e Variáveis de Ambiente
+# Credentials and Environment Variables
 .env
 .env.*
 *.pem
@@ -20,7 +20,7 @@ htmlcov/
 *credentials*.json
 *secret*
 
-# Dados Brutos e Artefatos Locais
+# Raw Data and Local Artifacts
 data/
 *.csv
 *.parquet
@@ -37,8 +37,34 @@ metastore_db/
 derby.log
 *.log
 
-# IDEs e Sistema Operacional
+# IDEs and Operating System
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
+
+# AWS
+.aws/
+
+# Databricks
+.databricks/
+.databrickscfg
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Data ingestion
+/landing/
+/checkpoints/
+
+# Python tooling
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Public templates and synthetic test data
+!/.env.example
+!/tests/fixtures/**/*.csv
